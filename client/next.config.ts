@@ -1,6 +1,6 @@
 import type { NextConfig } from 'next'
 
-const API_URL = process.env.API_URL
+const DATABASE_URL = process.env.DATABASE_URL ?? 'http://localhost:5000'
 
 const nextConfig: NextConfig = {
   cacheComponents: true,
@@ -23,11 +23,11 @@ const nextConfig: NextConfig = {
       },
     ],
   },
-   async rewrites() {
+  async rewrites() {
     return [
       {
         source: '/api/:path*',
-        destination: `${API_URL}/api/:path*`,
+        destination: `${DATABASE_URL}/api/:path*`,
       },
     ]
   },

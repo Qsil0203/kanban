@@ -1,4 +1,4 @@
-import { getAllProjects } from "@/lib/api/projects";
+import { getAllProjects } from "@/lib/database/projects";
 import { ProjectList } from "@/components/projects/project-list";
 import { Suspense } from "react";
 

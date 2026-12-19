@@ -1,6 +1,6 @@
 import type { NextConfig } from 'next'
 
-const DATABASE_URL = process.env.DATABASE_URL ?? 'http://localhost:5000'
+const DATABASE_URL = process.env.DATABASE_URL
 
 const nextConfig: NextConfig = {
   cacheComponents: true,

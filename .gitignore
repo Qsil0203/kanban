@@ -1,0 +1,21 @@
+# Зависимости
+node_modules/
+**/node_modules/
+
+# Сборки Next.js и TypeScript
+.next/
+**/.next/
+out/
+dist/
+**/dist/
+build/
+
+# Переменные окружения (чтобы не слить секреты и ключи)
+.env
+.env.local
+**/.env
+**/.env.local
+
+# Логи и системные файлы
+*.log
+.DS_Store

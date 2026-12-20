@@ -23,16 +23,9 @@ app.get("/api/health", (req, res) => {
 
 app.use("/api/projects", createProjectRouter(projectController))
 
-async function bootstrap() {
-  try {
-    await initDatabase();
+await initDatabase();
 
-    app.listen(PORT, () => {
-      console.log(`Server started on http://localhost:${PORT}`);
-    });
-  } catch (error) {
-    console.error('Failed to start server:', error);
-  }
-}
+app.listen(PORT, () => {
+    console.log(`Server started on http://localhost:${PORT}`);
+});
 
-bootstrap()
